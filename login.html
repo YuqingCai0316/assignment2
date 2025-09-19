@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Member Access</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="stylesheet" href="assets/service.css" />
+</head>
+<body>
+<header class="site">
+    <section class="container topbar">
+        <p class="brand">Vallejo Public Library</p>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a aria-current="page" href="login.html">Login</a></li>
+                <li><a href="javascript:void(0)">News</a></li>
+                <li><a href="javascript:void(0)">FAQ</a></li>
+            </ul>
+        </nav>
+    </section>
+</header>
+
+<main class="container grid cols-2">
+    <!-- Login section -->
+    <section aria-labelledby="login">
+        <h2 id="login">Existing Members</h2>
+        <p>Sign in with your library card number or email and your password.</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Login Credentials</legend>
+                <p>
+                    <label for="username">Library Card Number or Email</label><br>
+                    <input id="username" name="username" type="text" required>
+                </p>
+                <p>
+                    <label for="password">Password</label><br>
+                    <input id="password" name="password" type="password" required>
+                </p>
+                <p>
+                    <label><input type="checkbox" name="remember"> Remember me on this device</label>
+                </p>
+                <p><button type="submit">Login</button></p>
+            </fieldset>
+        </form>
+
+        <details>
+            <summary>Forgot your password?</summary>
+            <form action="#" method="post">
+                <p>
+                    <label for="resetEmail">Enter your email</label><br>
+                    <input id="resetEmail" name="resetEmail" type="email" required>
+                </p>
+                <p><button type="submit">Send Reset Link</button></p>
+            </form>
+        </details>
+    </section>
+
+    <!-- Application section -->
+    <section aria-labelledby="apply">
+        <h2 id="apply">Apply for a Library Card</h2>
+        <p>New to the library? Fill out this application form to create an account.</p>
+
+        <form action="#" method="post" aria-describedby="help">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p>
+                    <label for="fullname">Full Name</label><br>
+                    <input id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="dob">Date of Birth</label><br>
+                    <input id="dob" name="dob" type="date" required>
+                </p>
+                <p>
+                    <label for="address">Address</label><br>
+                    <input id="address" name="address" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Information</legend>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input id="email" name="email" type="email" required>
+                </p>
+                <p>
+                    <label for="phone">Phone Number</label><br>
+                    <input id="phone" name="phone" type="tel" placeholder="(optional)">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Security</legend>
+                <p>
+                    <label for="newPassword">Password</label><br>
+                    <input id="newPassword" name="newPassword" type="password" required>
+                </p>
+                <p>
+                    <label for="confirmPassword">Confirm Password</label><br>
+                    <input id="confirmPassword" name="confirmPassword" type="password" required>
+                </p>
+            </fieldset>
+
+            <p><button type="submit">Submit Application</button></p>
+            <p id="help">Once approved, you’ll receive a library card number by email.</p>
+        </form>
+
+        <aside>
+            <h3>Need Help?</h3>
+            <p>Questions about the application process? Email
+                <a href="mailto:info@vallejo-library.com">info@vallejo-library.com</a>
+                or call (707) 648-0000.</p>
+        </aside>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Vallejo Public Library — Empowering Readers, Enriching Community</p>
+</footer>
+</body>
+</html>

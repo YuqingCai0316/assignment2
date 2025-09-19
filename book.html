@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Books - Vallejo Public Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Browse and reserve books from Vallejo Public Library catalog." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body data-page="catalog">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site">
+  <section class="container topbar">
+    <p class="brand">Vallejo Public Library</p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a aria-current="page" href="books.html">Books</a></li>
+        <li><a href="library-card.html">Get a Library Card</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </section>
+</header>
+
+<main id="main" class="container">
+  <!-- Page title and search bar -->
+  <section class="section" aria-labelledby="books">
+    <h1 id="books">Book Catalog</h1>
+
+    <!-- Search form -->
+    <form role="search" class="card" style="margin-bottom:12px">
+      <label for="q">Search Catalog</label>
+      <input id="q" name="q" placeholder="Title / Author / ISBN" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <!-- Book catalog -->
+  <section class="section" aria-labelledby="collection">
+    <h2 id="collection">Featured Books</h2>
+    <section class="grid cols-3">
+
+      <!-- Book card 1 -->
+      <article class="card book-card" itemscope itemtype="https://schema.org/Book">
+        <figure>
+          <img class="cover"
+               src="assets/img/history.jpg"
+               alt="Cover of 'A People’s History of the United States'"
+               width="200" height="280" loading="lazy" decoding="async">
+          <figcaption class="sr-only">Book cover</figcaption>
+        </figure>
+
+        <h3 itemprop="name">A People’s History of the United States</h3>
+        <p><strong>Author:</strong> <span itemprop="author">Howard Zinn</span></p>
+
+        <section class="meta">
+          <dl>
+            <dt>ISBN</dt><dd itemprop="isbn">9780062397348</dd>
+            <dt>Categories</dt><dd><span itemprop="genre">History</span></dd>
+          </dl>
+        </section>
+
+        <section class="avail">
+          <strong>Available:</strong>
+          <span>3</span> / <span>5</span>
+        </section>
+
+        <section class="book-actions">
+          <button type="button" class="btn">Reserve</button>
+          <a class="btn secondary" href="book-history.html">Details</a>
+        </section>
+      </article>
+
+      <!-- Book card 2 -->
+      <article class="card book-card" itemscope itemtype="https://schema.org/Book">
+        <figure>
+          <img class="cover"
+               src="assets/img/novel.jpg"
+               alt="Cover of 'To Kill a Mockingbird'"
+               width="200" height="280" loading="lazy" decoding="async">
+          <figcaption class="sr-only">Book cover</figcaption>
+        </figure>
+
+        <h3 itemprop="name">To Kill a Mockingbird</h3>
+        <p><strong>Author:</strong> <span itemprop="author">Harper Lee</span></p>
+
+        <section class="meta">
+          <dl>
+            <dt>ISBN</dt><dd itemprop="isbn">9780061120084</dd>
+            <dt>Categories</dt><dd><span itemprop="genre">Literature</span></dd>
+          </dl>
+        </section>
+
+        <section class="avail">
+          <strong>Available:</strong>
+          <span>0</span> / <span>6</span>
+        </section>
+
+        <section class="book-actions">
+          <button type="button" class="btn" disabled>Join Waitlist</button>
+          <a class="btn secondary" href="book-mockingbird.html">Details</a>
+        </section>
+      </article>
+
+      <!-- Book card 3 -->
+      <article class="card book-card" itemscope itemtype="https://schema.org/Book">
+        <figure>
+          <img class="cover"
+               src="assets/img/scifi.jpg"
+               alt="Cover of 'Dune'"
+               width="200" height="280" loading="lazy" decoding="async">
+          <figcaption class="sr-only">Book cover</figcaption>
+        </figure>
+
+        <h3 itemprop="name">Dune</h3>
+        <p><strong>Author:</strong> <span itemprop="author">Frank Herbert</span></p>
+
+        <section class="meta">
+          <dl>
+            <dt>ISBN</dt><dd itemprop="isbn">9780441172719</dd>
+            <dt>Categories</dt><dd><span itemprop="genre">Science Fiction</span></dd>
+          </dl>
+        </section>
+
+        <section class="avail">
+          <strong>Available:</strong>
+          <span>2</span> / <span>4</span>
+        </section>
+
+        <section class="book-actions">
+          <button type="button" class="btn">Reserve</button>
+          <a class="btn secondary" href="book-dune.html">Details</a>
+        </section>
+      </article>
+
+    </section>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">&copy; 2025 Vallejo Public Library</div>
+</footer>
+
+</body>
+</html>
